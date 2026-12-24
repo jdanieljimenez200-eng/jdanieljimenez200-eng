@@ -26,3 +26,7 @@ I code with the help of AI. My own coding level is basic: I can read code, and I
 | **Security** | Wazuh, VirusTotal, auditd, Debian |
 | **Data** | MySQL, PostgreSQL, Supabase |
 | **Code** | Python, TypeScript, Next.js, Node.js |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jimenez-morales-jorge-daniel-1aa975393/)
