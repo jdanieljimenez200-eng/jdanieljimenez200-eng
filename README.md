@@ -1,28 +1,28 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-oscuro.svg">
-  <img src="assets/banner-claro.svg" width="100%" alt="Jorge Daniel Jiménez, ciberseguridad. Junto al nombre, cuatro barras con los niveles de alerta 5, 12, 3 y 7.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Jorge Daniel Jiménez, cybersecurity. Next to the name, four bars showing alert levels 5, 12, 3 and 7.">
 </picture>
 
-<sub>Las barras son una prueba real del laboratorio de <a href="https://github.com/jdanieljimenez200-eng/medsent">MedSent</a>: entra un archivo de prueba (nivel 5), 66 antivirus lo marcan (12), la respuesta automática actúa (3) y el archivo queda eliminado (7).</sub>
+<sub>The bars are a real test from the <a href="https://github.com/jdanieljimenez200-eng/medsent">MedSent</a> lab: a test file comes in (level 5), 66 antivirus engines flag it (12), the automatic response kicks in (3) and the file is removed (7).</sub>
 
-Estudio Ingeniería en Ciberseguridad en la Universidad Amerike. Busco prácticas o un primer empleo en análisis de alertas y detección de amenazas.
+I study Cybersecurity Engineering at Universidad Amerike. I'm looking for an internship or a first job in alert analysis and threat detection.
 
-Programo con ayuda de IA. Mi nivel escribiendo código es básico: sé leerlo, y con esa base sigo aprendiendo.
+I code with the help of AI. My own coding level is basic: I can read code, and I keep learning from there.
 
-## Proyectos
+## Projects
 
-**[MedSent](https://github.com/jdanieljimenez200-eng/medsent)** · Detección temprana de amenazas para hospitales, con Wazuh, un monitor de alertas en Python y MySQL. Proyecto académico de 8 estudiantes en el que fui Sub Project Manager.
+**[MedSent](https://github.com/jdanieljimenez200-eng/medsent)** · Early threat detection for hospitals, with Wazuh, a Python alert monitor and MySQL. Academic project by 8 students, where I was Sub Project Manager.
 
-**[Deportes en Juego](https://github.com/jdanieljimenez100-blip/tienda-deportiva-bd)** · Ventas, pagos y existencias de una tienda deportiva. El programa se conecta a MySQL con un usuario propio, nunca como administrador.
+**[Deportes en Juego](https://github.com/jdanieljimenez100-blip/tienda-deportiva-bd)** · Sales, payments and stock for a sports store. The program connects to MySQL with its own user, never as administrator.
 
-**[Sale](https://github.com/jdanieljimenez100-blip/sale)** · Punto de venta para restaurantes, hecho para un hackatón. Un cobro solo pasa a «pagado» cuando el servidor recibe un aviso firmado del proveedor de pagos.
+**[Sale](https://github.com/jdanieljimenez100-blip/sale)** · Point of sale for restaurants, built for a hackathon. A charge only becomes "paid" when the server receives a signed notice from the payment provider.
 
-**[BI 0 a 100](https://github.com/jdanieljimenez200-eng/BI-0-100)** · Plataforma que analiza si un negocio es viable en lo comercial, financiero, técnico y legal.
+**[BI 0 a 100](https://github.com/jdanieljimenez200-eng/BI-0-100)** · Platform that analyzes whether a business is viable commercially, financially, technically and legally.
 
-## Herramientas que aparecen en estos proyectos
+## Tools used in these projects
 
-| Área | Herramientas |
+| Area | Tools |
 |---|---|
-| **Seguridad** | Wazuh, VirusTotal, auditd, Debian |
-| **Datos** | MySQL, PostgreSQL, Supabase |
-| **Código** | Python, TypeScript, Next.js, Node.js |
+| **Security** | Wazuh, VirusTotal, auditd, Debian |
+| **Data** | MySQL, PostgreSQL, Supabase |
+| **Code** | Python, TypeScript, Next.js, Node.js |
